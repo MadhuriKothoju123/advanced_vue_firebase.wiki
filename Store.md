@@ -6,6 +6,13 @@
 * state-> data
 * actions-> methods
 * getters-> computed.
+> Setup Stores:(more flexible and powerful.)
+* Similar to the Vue Composition API's [setup function], we can pass in a function that defines reactive properties and methods and returns an object with the properties and methods we want to expose.
+* ref()s become state properties
+* computed()s become getters
+* function()s become actions
+> StoreToRef:
+* In order to extract properties from the store while keeping its reactivity, you need to use storeToRefs(). It will create refs for every reactive property. This is useful when you are only using state from the store but not calling any action.
 
 
 
