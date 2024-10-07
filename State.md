@@ -15,4 +15,10 @@ return{
   user: UserInfo | null
 }
 
+# resetting the state:
+* const store = useStore()
+
+store.$reset()-->[Option Stores] you can reset the state to its initial value by calling the $reset() method.
+*In [Setup Stores], you need to create your own $reset() method
+
 
